@@ -1,4 +1,4 @@
-# SurgiSync: a hard real-time haptic control loop on QNX 8.0
+# MedTech: a hard real-time haptic control loop on QNX 8.0
 
 **Team AAA Battery · QNXHACK-HYD-013 · Hyderabad**
 Platform: Raspberry Pi 4B (4 × Cortex-A72) · QNX Neutrino 8.0 (AArch64) · Momentics IDE 8.0
